@@ -1,0 +1,1 @@
+The spawning pool of the Gods.  It came with them when they were banished from their world.
